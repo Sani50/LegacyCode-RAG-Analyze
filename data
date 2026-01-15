@@ -1,0 +1,5 @@
+ERPNext discount calculation is handled in Sales Invoice.
+Item level discount is applied before taxes.
+Pricing Rules override item prices.
+Document level discount applies on net total.
+Taxes are calculated after discounts.
