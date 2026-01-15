@@ -1,0 +1,28 @@
+# AI RAG Internship Project – Legacy Code Analyzer
+
+This project demonstrates a Retrieval-Augmented Generation (RAG) pipeline
+designed to help AI assistants understand legacy enterprise codebases such
+as ERPNext.
+
+## Objective
+To convert legacy system knowledge into searchable semantic embeddings
+so that AI tools can answer domain-specific questions accurately.
+
+## Architecture
+- Text knowledge extraction
+- Sentence embeddings using transformers
+- Vector search using FAISS
+- REST API for querying context
+
+## Usage
+1. Install dependencies  
+   `pip install -r requirements.txt`
+
+2. Run the app  
+   `python app.py`
+
+3. Ask questions via POST request:
+```json
+{
+  "question": "How does discount calculation work in ERPNext?"
+}
